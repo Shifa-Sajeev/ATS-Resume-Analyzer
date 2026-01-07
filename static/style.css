@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* 🌈 Page Background */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #dbeafe, #fce7f3, #ede9fe);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 📦 Main Container */
+.container {
+    width: 100%;
+    max-width: 720px;
+    padding: 20px;
+}
+
+/* 🧠 Heading */
+.title {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 25px;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+/* 📝 Form Box */
+.form-box {
+    background: linear-gradient(180deg, #ffffff, #f8fafc);
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* 🧾 Form Group */
+.form-group {
+    margin-bottom: 22px;
+}
+
+/* 🏷 Labels */
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+/* 📂 File Upload */
+input[type="file"] {
+    width: 100%;
+    padding: 14px;
+    border: 2px dashed #6366f1;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #eef2ff, #f5f3ff);
+    color: #312e81;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+input[type="file"]:hover {
+    background: #e0e7ff;
+    border-color: #4f46e5;
+}
+
+/* 📝 Textarea */
+textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1.5px solid #c7d2fe;
+    resize: none;
+    font-size: 15px;
+    background: #f8fafc;
+    color: #1e293b;
+    transition: border 0.3s;
+}
+
+textarea::placeholder {
+    color: #64748b;
+}
+
+/* ✨ Focus */
+textarea:focus,
+input:focus {
+    outline: none;
+    border-color: #6366f1;
+}
+
+/* 🚀 Button */
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.4);
+}
+
+/* 📊 Results Box */
+.result-box {
+    margin-top: 35px;
+    background: linear-gradient(180deg, #ffffff, #f1f5f9);
+    padding: 22px;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* 📈 ATS Score */
+.result-box h2 {
+    text-align: center;
+    color: #15803d;
+    font-size: 26px;
+}
+
+.result-box span {
+    color: #166534;
+    font-weight: 700;
+}
+
+/* 📌 Result Sections */
+.result-section {
+    margin-top: 22px;
+}
+
+.result-section h3 {
+    color: #1e293b;
+    font-size: 18px;
+}
+
+/* 📋 Lists */
+ul {
+    padding-left: 22px;
+}
+
+ul li {
+    margin-bottom: 8px;
+    color: #334155;
+    font-weight: 500;
+}
+
+/* ❌ Missing Skills */
+ul.missing li {
+    color: #b91c1c;
+}
